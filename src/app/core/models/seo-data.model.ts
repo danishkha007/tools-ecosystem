@@ -12,6 +12,7 @@ export interface Seo {
     title: string;
     metaDescription: string;
     keywords: string[];
+    tags?: string[];
     canonicalUrl: string;
     h1: string;
     h2: string;

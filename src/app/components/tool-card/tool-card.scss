@@ -207,3 +207,42 @@
     font-size: 0.88rem;
   }
 }
+
+
+
+
+
+
+.tool-card{
+  --c:#467be5; --bg:#EEF0FF;               /* accent + tint, set per category below */
+  --ink:#0F1737; --muted:#5E6785; --line:#E8EBF3;
+  display:flex;flex-direction:column;gap:14px;height:-webkit-fill-available;
+  padding:22px;border:1px solid var(--line);border-radius:22px;background:#fff;
+  color:var(--ink);text-decoration:none;font-family:'DM Sans','Segoe UI',system-ui,sans-serif;line-height:1.45;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.tool-card:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--c) 35%,#fff);box-shadow:0 24px 40px -24px color-mix(in srgb,var(--c) 60%,transparent)}
+.tool-card:focus-visible{outline:3px solid var(--c);outline-offset:3px}
+ 
+.tool-card__meta{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.tool-card__icon{width:48px;height:48px;border-radius:14px;background:var(--bg);color:var(--c);display:grid;place-items:center;flex:none}
+.tool-card__icon svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tool-card__tag{font-size:12px;font-weight:600;color:var(--c);background:var(--bg);padding:4px 10px;border-radius:99px;white-space:nowrap}
+ 
+.tool-card__title{margin:0;font-family:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;font-weight:800;font-size:19px;line-height:1.2;letter-spacing:-.01em}
+.tool-card__desc{margin:-6px 0 0;font-size:14.5px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+ 
+.tool-card__cta{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:14.5px;color:var(--c)}
+.tool-card__cta span{transition:transform .2s}
+.tool-card:hover .tool-card__cta span{transform:translateX(5px)}
+ 
+/* category colors: the card reads data-category, no inline styles needed */
+.tool-card[data-category="Developer Tools"]{--c:#4F46E5;--bg:#EEF0FF}
+.tool-card[data-category="Trading Tools"]{--c:#0B8A5F;--bg:#E0F6EC}
+.tool-card[data-category="Career Tools"]{--c:#C2670A;--bg:#FFF1DC}
+.tool-card[data-category="PDF Tools"]{--c:#D2392C;--bg:#FDEAE7}
+.tool-card[data-category="Image Tools"]{--c:#8B2FD6;--bg:#F3E8FF}
+.tool-card[data-category="Utility Tools"]{--c:#475569;--bg:#EDF0F6}
+.tool-card[data-category="Finance Tools"]{--c:#0B7C93;--bg:#DFF4F8}
+ 
+@media (prefers-reduced-motion:reduce){.tool-card,.tool-card__cta span{transition:none}.tool-card:hover{transform:none}}

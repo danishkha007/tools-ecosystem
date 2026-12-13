@@ -50,8 +50,8 @@
     "tools": [
         {
             "id": "loan-calculator",
-            "title": "Free Loan Calculator | Monthly Payment & Amortization Schedule | MyToolTrove",
-            "metaDescription": "Calculate your monthly loan payment, total interest, payoff date, and amortization schedule for free. Plan fixed-rate loans and see how extra payments can save money.",
+            "title": "Free Loan EMI & Amortization Calculator | MyToolTrove",
+            "metaDescription": "Calculate loan EMI, total interest, and amortization schedules in your browser. Compare personal, home, or car loan costs with this free Indian loan calculator.",
             "h1": "Free Loan Calculator",
             "h2": "Calculate Monthly Payments, Total Interest, and Your Loan Payoff Date",
             "canonicalUrl": "https://mytooltrove.com/tools/finance/loan-calculator",
@@ -60,17 +60,18 @@
                 "monthly payment calculator",
                 "loan payment calculator",
                 "amortization calculator",
-                "loan amortization schedule",
-                "interest calculator",
-                "extra payment calculator",
-                "fixed rate loan calculator",
-                "free loan calculator"
+                "loan amortization schedule"
+            ],
+            "tags": [
+                "Loan Calculator",
+                "EMI Planning",
+                "Amortization Schedule"
             ]
         },
         {
             "id": "gann-hexagonal-sr-calculator",
             "title": "GANN Hexagonal Support & Resistance Calculator | MyToolTrove",
-            "metaDescription": "Calculate dynamic support and resistance levels using GANN's mathematical ratios. Free online GANN hexagonal calculator for trading and technical analysis.",
+            "metaDescription": "Calculate GANN hexagonal support and resistance levels from price inputs. Explore projected levels for market analysis with this free browser-based calculator.",
             "h1": "GANN Hexagonal Support & Resistance Calculator",
             "h2": "Calculate Dynamic Support and Resistance Levels Using GANN Theory",
             "canonicalUrl": "https://mytooltrove.com/tools/trading/gann-hexagonal-support-resistance-calculator",
@@ -79,18 +80,18 @@
                 "support level",
                 "resistance level",
                 "trading tools",
-                "technical analysis",
-                "GANN hexagonal calculator",
-                "GANN support resistance",
-                "free GANN calculator",
-                "GANN levels calculator",
-                "GANN price levels"
+                "technical analysis"
+            ],
+            "tags": [
+                "GANN Calculator",
+                "Support Resistance",
+                "Trading Analysis"
             ]
         },
         {
             "id": "resume-builder",
-            "title": "Free Resume Builder Online | Create ATS-Friendly Resumes | MyToolTrove",
-            "metaDescription": "Create professional resumes online for free with our AI-powered resume builder. Choose from ATS-friendly templates, customize layouts, and download in PDF. Perfect for job seekers and career changers.",
+            "title": "Free ATS Resume Builder with Templates | MyToolTrove",
+            "metaDescription": "Build an ATS-friendly resume using editable sections and templates. Create and export a professional resume in your browser for free, with no account needed.",
             "h1": "Free Online Resume Builder",
             "h2": "Create ATS-Friendly Resumes That Get Noticed",
             "canonicalUrl": "https://mytooltrove.com/tools/career/resume-builder",
@@ -99,20 +100,18 @@
                 "free resume maker",
                 "create resume online",
                 "ATS friendly resume",
-                "professional resume template",
-                "job resume builder",
-                "CV maker free",
-                "resume generator",
-                "online resume creator",
-                "career resume builder",
-                "job application resume",
-                "hire resume builder"
+                "professional resume template"
+            ],
+            "tags": [
+                "Resume Builder",
+                "ATS Resume",
+                "Career Tools"
             ]
         },
         {
             "id": "pdf-compressor",
-            "title": "Free PDF Compressor Online | Reduce PDF File Size | MyToolTrove",
-            "metaDescription": "Compress PDF files online for free. Reduce PDF file size while maintaining quality. Fast, secure, and no registration required. Perfect for email and web sharing.",
+            "title": "Free PDF Compressor & Reducer Online | MyToolTrove",
+            "metaDescription": "Compress PDF files locally in your browser without uploading documents. Choose settings, review the result, and download your smaller PDF file for free.",
             "h1": "Free Online PDF Compressor",
             "h2": "Reduce PDF File Size Without Losing Quality",
             "canonicalUrl": "https://mytooltrove.com/tools/pdf/pdf-compressor",
@@ -121,18 +120,18 @@
                 "reduce pdf size",
                 "compress pdf online",
                 "pdf size reducer",
-                "free pdf compressor",
-                "shrink pdf",
-                "pdf file size reducer",
-                "optimize pdf",
-                "pdf optimizer",
-                "small pdf"
+                "free pdf compressor"
+            ],
+            "tags": [
+                "PDF Compression",
+                "File Size Reduction",
+                "Local Processing"
             ]
         },
         {
             "id": "pdf-merger",
-            "title": "Merge PDF Online Free — 100% Private & Local Processing | MyToolTrove",
-            "metaDescription": "Merge PDF files instantly without uploading them to a server. 100% private, local processing, no sign-up, and no daily limits. Try the safest PDF merger now.",
+            "title": "Free PDF Merger Online | Private Local Tool | MyToolTrove",
+            "metaDescription": "Merge PDF files into one document locally in your browser. Arrange files and download the result without uploading documents or creating an account. Free tool.",
             "h1": "Merge PDF Online Free\n100% Private & Local Processing",
             "h2": "Combine Multiple PDF Files into One",
             "canonicalUrl": "https://mytooltrove.com/tools/pdf/pdf-merger",
@@ -141,18 +140,18 @@
                 "combine pdf",
                 "merge pdf files",
                 "join pdf",
-                "pdf combiner",
-                "merge pdf online",
-                "free pdf merger",
-                "pdf joiner",
-                "combine pdf files",
-                "pdf merge tool"
+                "pdf combiner"
+            ],
+            "tags": [
+                "PDF Merger",
+                "Document Processing",
+                "Local Files"
             ]
         },
         {
             "id": "image-compressor",
-            "title": "Free Image Compressor Online | Reduce Image File Size | MyToolTrove",
-            "metaDescription": "Compress images online for free. Reduce JPEG, PNG, and WebP file sizes while maintaining quality. Perfect for web optimization and faster loading.",
+            "title": "Free Image Compressor Online | Fast & Free | MyToolTrove",
+            "metaDescription": "Compress JPG, PNG, and WebP images in your browser. Adjust quality, preview results, and download optimized files without uploading your images to a server.",
             "h1": "Free Online Image Compressor",
             "h2": "Reduce Image File Size Without Losing Quality",
             "canonicalUrl": "https://mytooltrove.com/tools/image/image-compressor",
@@ -161,18 +160,18 @@
                 "compress image",
                 "reduce image size",
                 "jpeg compressor",
-                "png compressor",
-                "image optimizer",
-                "photo compressor",
-                "picture compressor",
-                "free image compressor",
-                "web image optimizer"
+                "png compressor"
+            ],
+            "tags": [
+                "Image Compression",
+                "Photo Optimization",
+                "Local Processing"
             ]
         },
         {
             "id": "json-formatter",
-            "title": "Free JSON Formatter Online | Format & Beautify JSON | MyToolTrove",
-            "metaDescription": "Format and beautify JSON data online for free. Improve readability with proper indentation and syntax highlighting. Secure, client-side processing.",
+            "title": "Free Online JSON Formatter & Validator | MyToolTrove",
+            "metaDescription": "Format and validate JSON in your browser. Find syntax errors and copy readable output; your entered data stays on your device. No signup required today.",
             "h1": "Free Online JSON Formatter",
             "h2": "Format and Beautify Your JSON Data",
             "canonicalUrl": "https://mytooltrove.com/tools/developer/json-formatter",
@@ -181,18 +180,18 @@
                 "format json",
                 "beautify json",
                 "json prettify",
-                "json pretty print",
-                "json validator",
-                "json beautifier",
-                "online json formatter",
-                "free json tool",
-                "json syntax checker"
+                "json pretty print"
+            ],
+            "tags": [
+                "JSON Formatter",
+                "JSON Validation",
+                "Developer Tools"
             ]
         },
         {
             "id": "qr-code-generator",
-            "title": "Free QR Code Generator Online | Generate QR Codes instantly | MyToolTrove",
-            "metaDescription": "Create high-quality QR codes for free online. Support text, URLs, and WiFi QR codes. Download as PNG or SVG. No signup required.",
+            "title": "Free QR Code Generator Online for Links | MyToolTrove",
+            "metaDescription": "Create a QR code from a URL or text, customize it, and download the image. This free browser tool needs no account and processes your content locally.",
             "h1": "Free Online QR Code Generator",
             "h2": "Generate High-Quality QR Codes in Seconds",
             "canonicalUrl": "https://mytooltrove.com/tools/utility/qr-code-generator",
@@ -201,19 +200,18 @@
                 "generate qr code",
                 "free qr code",
                 "qr code creator",
-                "online qr code",
-                "qr code maker",
-                "qr code downloader",
-                "qr code generator free",
-                "text qr code",
-                "url qr code",
-                "wifi qr code"
+                "online qr code"
+            ],
+            "tags": [
+                "QR Code Generator",
+                "Link Sharing",
+                "Browser Tool"
             ]
         },
         {
             "id": "command-designer",
-            "title": "Free Command Designer | CLI Command Builder for kubectl, Docker, Git | MyToolTrove",
-            "metaDescription": "Build CLI commands visually for kubectl, Docker, Git, npm, yarn & Python. Select options from dropdowns to generate ready-to-execute commands — free & browser-based.",
+            "title": "Free CLI Command Designer for Docker & Git | MyToolTrove",
+            "metaDescription": "Build command-line instructions for Docker, Git, kubectl, and other developer tools. Configure options and copy the generated command from your browser.",
             "h1": "Command Designer",
             "h2": "Build CLI Commands Visually Without Memorizing Syntax",
             "canonicalUrl": "https://mytooltrove.com/tools/developer/command-designer",
@@ -222,12 +220,146 @@
                 "cli command generator",
                 "kubectl command builder",
                 "docker command builder",
-                "git command generator",
-                "npm command builder",
-                "command line tool",
-                "free command designer",
-                "cli command designer",
-                "visual command builder"
+                "git command generator"
+            ],
+            "tags": [
+                "Command Designer",
+                "CLI Builder",
+                "Developer Utilities"
+            ]
+        },
+        {
+            "id": "dep-graph-viewer",
+            "title": "Free Dependency Graph Viewer for npm | MyToolTrove",
+            "metaDescription": "Explore project dependencies as an interactive graph. Load a supported manifest to inspect relationships and trace dependency paths locally in your browser.",
+            "h1": "Dependency Graph Viewer",
+            "h2": "Visualize Your package.json Dependencies as an Interactive Graph",
+            "canonicalUrl": "https://mytooltrove.com/tools/developer/dep-graph-viewer",
+            "keywords": [
+                "dependency graph viewer",
+                "package.json visualizer",
+                "npm dependency graph",
+                "dependency tree viewer",
+                "npm graph"
+            ],
+            "tags": [
+                "Dependency Graph",
+                "Package Analysis",
+                "Developer Tools"
+            ]
+        },
+        {
+            "id": "emi-prepayment-calculator",
+            "title": "Free EMI Prepayment Calculator for India | MyToolTrove",
+            "metaDescription": "Estimate interest savings and payoff time after a one-time or recurring loan prepayment. Compare EMI, tenure, and an amortization schedule in your browser.",
+            "h1": "EMI Prepayment Calculator",
+            "h2": "Prepayment amount, date, and frequency determine an estimate of interest saved and the updated amortization schedule.",
+            "canonicalUrl": "https://mytooltrove.com/tools/finance/emi-prepayment-calculator",
+            "keywords": [
+                "emi prepayment calculator",
+                "india finance calculator",
+                "free online calculator",
+                "browser-based calculator"
+            ],
+            "tags": [
+                "EMI Prepayment",
+                "Loan Savings",
+                "Amortization Schedule"
+            ]
+        },
+        {
+            "id": "debt-free-date-calculator",
+            "title": "Free Debt-Free Date Calculator for India | MyToolTrove",
+            "metaDescription": "Compare Avalanche and Snowball for loans and cards. Estimate payoff dates, interest, and order using balances, rates, minimums, and extra payments locally.",
+            "h1": "Debt-Free Date Calculator",
+            "h2": "Add loan balances, interest rates, minimum EMIs, and extra monthly payments to estimate payoff dates, interest, and order.",
+            "canonicalUrl": "https://mytooltrove.com/tools/finance/debt-free-date-calculator",
+            "keywords": [
+                "debt-free date calculator",
+                "india finance calculator",
+                "free online calculator",
+                "browser-based calculator"
+            ],
+            "tags": [
+                "Debt Payoff",
+                "Avalanche Method",
+                "Snowball Method"
+            ]
+        },
+        {
+            "id": "loan-comparison-calculator",
+            "title": "Free Loan Offer Comparison Calculator | MyToolTrove",
+            "metaDescription": "Compare two or three loan offers by EMI, interest, processing fee, and total cost. Enter each offer’s rate, amount, and tenure for a free browser estimate.",
+            "h1": "Loan Comparison Calculator",
+            "h2": "Enter amount, rate, tenure, and processing fee for each offer to compare borrowing costs side by side.",
+            "canonicalUrl": "https://mytooltrove.com/tools/finance/loan-comparison-calculator",
+            "keywords": [
+                "loan comparison calculator",
+                "india finance calculator",
+                "free online calculator",
+                "browser-based calculator"
+            ],
+            "tags": [
+                "Loan Comparison",
+                "EMI Estimates",
+                "Processing Fees"
+            ]
+        },
+        {
+            "id": "gst-calculator-india",
+            "title": "Free GST Calculator for India with CGST Split | MyToolTrove",
+            "metaDescription": "Add or remove GST at 5%, 12%, 18%, 28%, or a custom rate. See the taxable amount, total GST, and CGST and SGST split with this free Indian GST calculator.",
+            "h1": "GST Calculator (India)",
+            "h2": "Enter an amount, choose a GST rate and whether to add or remove tax, then view the tax split and total.",
+            "canonicalUrl": "https://mytooltrove.com/tools/finance/gst-calculator-india",
+            "keywords": [
+                "gst calculator (india)",
+                "india finance calculator",
+                "free online calculator",
+                "browser-based calculator"
+            ],
+            "tags": [
+                "GST Calculator",
+                "CGST SGST",
+                "Indian Tax"
+            ]
+        },
+        {
+            "id": "sip-calculator",
+            "title": "Free SIP Calculator with Year-Wise Returns | MyToolTrove",
+            "metaDescription": "Estimate value of monthly SIP investments using an assumed annual return and duration. View contributions, growth, and year-wise projections in your browser.",
+            "h1": "SIP Calculator",
+            "h2": "Enter the monthly investment, assumed annual return, and duration to view an estimated projection.",
+            "canonicalUrl": "https://mytooltrove.com/tools/finance/sip-calculator",
+            "keywords": [
+                "sip calculator",
+                "india finance calculator",
+                "free online calculator",
+                "browser-based calculator"
+            ],
+            "tags": [
+                "SIP Calculator",
+                "Monthly Investment",
+                "Returns Projection"
+            ]
+        },
+        {
+            "id": "fd-calculator",
+            "title": "Free FD Calculator with Compounding Tool | MyToolTrove",
+            "metaDescription": "Estimate FD maturity value, interest, and year-wise growth. Enter deposit amount, rate, tenure, and compounding frequency for an Indian deposit estimate.",
+            "h1": "FD Calculator",
+            "h2": "Enter the deposit, annual rate, tenure, and compounding frequency to estimate maturity proceeds.",
+            "canonicalUrl": "https://mytooltrove.com/tools/finance/fd-calculator",
+            "keywords": [
+                "fd calculator",
+                "india finance calculator",
+                "free online calculator",
+                "browser-based calculator"
+            ],
+            "tags": [
+                "FD Calculator",
+                "Fixed Deposit",
+                "Compound Interest"
             ]
         }
     ],

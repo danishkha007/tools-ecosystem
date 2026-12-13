@@ -1,6 +1,7 @@
 import { Component, Input } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FAQSection } from '../../core/models/tool-data.model';
+import { RouterLink } from '@angular/router';
 
 export interface FaqItem {
   question: string;
@@ -10,7 +11,7 @@ export interface FaqItem {
 @Component({
   selector: 'app-faq-section',
   standalone: true,
-  imports: [CommonModule],
+  imports: [CommonModule, RouterLink],
   templateUrl: './faq-section.html',
   styleUrl: './faq-section.scss',
 })

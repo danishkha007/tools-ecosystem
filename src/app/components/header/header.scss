@@ -2,8 +2,8 @@
   position: sticky;
   top: 0;
   z-index: 1000;
-  background: rgba(255, 255, 255, 0.95);
-  backdrop-filter: blur(20px);
+  background: rgb(255, 255, 255);
+  backdrop-filter: blur(4px);
   -webkit-backdrop-filter: blur(20px);
   border-bottom: 1px solid #d1d5db;
 }
@@ -41,9 +41,9 @@
 
 .menu-toggle {
   display: none;
-  width: 42px;
-  height: 42px;
-  flex: 0 0 42px;
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
   align-items: center;
   justify-content: center;
   flex-direction: column;
@@ -81,7 +81,7 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    min-height: 40px;
+    min-height: 44px;
     padding: 9px clamp(10px, 1.25vw, 18px);
     border-radius: 8px;
     text-decoration: none;
@@ -116,7 +116,7 @@
     align-items: center;
     justify-content: center;
     gap: 6px;
-    min-height: 40px;
+    min-height: 44px;
     cursor: pointer;
     padding: 9px clamp(10px, 1.25vw, 18px);
     border-radius: 8px;
@@ -267,8 +267,10 @@
       letter-spacing: 0.05em;
 
       a {
-        min-height: 0;
-        padding: 0;
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        padding: 0 6px;
         color: #334155;
         font-size: inherit;
         font-weight: inherit;
@@ -292,8 +294,8 @@
 
     a {
       display: block;
-      min-height: 20px;
-      padding: 9px 0;
+      min-height: 44px;
+      padding: 11px 0;
       border-radius: 8px;
       text-decoration: none;
       font-size: 0.86rem;
@@ -328,6 +330,7 @@
   .cta-small {
     display: inline-flex;
     align-items: center;
+    min-height: 44px;
     gap: 8px;
     padding: 10px 20px;
     background: linear-gradient(135deg, #3b82f6 0%, #2f84ff 100%);
@@ -414,7 +417,7 @@
     a {
       justify-content: flex-start;
       width: 100%;
-      min-height: 42px;
+      min-height: 44px;
       padding: 10px 12px;
       font-size: 0.92rem;
       white-space: normal;
@@ -429,7 +432,7 @@
     .dropdown-toggle {
       width: 100%;
       justify-content: space-between;
-      min-height: 42px;
+      min-height: 44px;
       padding: 10px 12px;
       font-size: 0.92rem;
       background: #f8fafc;
@@ -480,9 +483,9 @@
   }
 
   .menu-toggle {
-    width: 40px;
-    height: 40px;
-    flex-basis: 40px;
+    width: 44px;
+    height: 44px;
+    flex-basis: 44px;
   }
 
   .nav-links {

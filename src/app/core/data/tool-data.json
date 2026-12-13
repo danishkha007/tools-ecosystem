@@ -2,207 +2,207 @@
     "name": "Tool Data",
     "description": "Data for tools on MyToolTrove.",
     "tools": [
-{
-    "id": "loan-calculator",
-    "name": "Loan Calculator",
-    "route": "tools/finance/loan-calculator",
-    "category": "finance-tools",
-    "icon": "tools/loan-calculator/logo.png",
-    "iconAlt": "Loan Calculator",
-    "shortDescription": "Calculate loan EMI, interest & payoff instantly",
-    "longDescription": "Calculate your monthly loan payments, total interest, and full amortization schedule in seconds.\nUnlike other calculators, MyToolTrove runs entirely in your browser,\nmeaning <strong style=\"color: #000;\">your financial details never touch a remote server.</strong>",
-    "buttonText": "Calculate Loan",
-    "rating": "4.9",
-    "reviewsCount": "2",
-    "tags": [
-        "Always Free",
-        "Browser-Based",
-        "Data Secured"
-    ],
-    "aboutSection": {
-        "badgeText": "About Loan Calculator",
-        "badgeIcon": "M12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2",
-        "title": "Free Loan & EMI Calculator\n<strong style=\"color: #3c8cff;\">Fast & </strong><strong style=\"color: #3fb676;\">Accurate</strong>",
-        "description": "Estimate your monthly EMI, total interest payable, and full repayment schedule for any personal, home, auto, or business loan. All calculations run instantly in your browser with bank-grade formula accuracy — no signup, no data collection.",
-        "ctaPrimaryText": "Calculate My EMI Now",
-        "ctaNote": "No signup required • 100% free forever",
-        "features": [
-            {
-                "title": "100% Local Calculation",
-                "description": "Your loan amount, income, and personal details never leave your device or touch a server."
-            },
-            {
-                "title": "Instant Results",
-                "description": "See your EMI, total interest, and total payment update in real time as you adjust inputs."
-            },
-            {
-                "title": "No Daily Limits",
-                "description": "Run unlimited calculations for as many loan scenarios as you need."
-            },
-            {
-                "title": "Cross-Platform Compatibility",
-                "description": "Works perfectly on Windows, macOS, Linux, iOS, and Android."
-            }
-        ],
-        "visualContent": {
-            "type": "image",
-            "src": "/tools/loan-calculator/about/loan-calculator.png",
-            "alt": "Loan Calculator About Section Preview"
-        }
-    },
-    "featuresSection": {
-        "label": "Loan Calculator Features",
-        "title": "Everything You Need to Plan Your Loan",
-        "subtitle": "Powerful features to help you understand your loan repayment easily and efficiently.\nBuilt for everyone, completely free to use.",
-        "features": [
-            {
-                "iconPath": "/tools/loan-calculator/features/emi-breakdown.png",
-                "title": "EMI Breakdown",
-                "description": "See exactly how much of each payment goes to principal vs. interest"
-            },
-            {
-                "iconPath": "/tools/loan-calculator/features/amortization-schedule.png",
-                "title": "Amortization Schedule",
-                "description": "View a full month-by-month or year-by-year repayment table"
-            },
-            {
-                "iconPath": "/tools/loan-calculator/features/interest-comparison.png",
-                "title": "Interest Rate Comparison",
-                "description": "Compare total interest across different rates and tenures"
-            },
-            {
-                "iconPath": "/tools/loan-calculator/features/100-secure.png",
-                "title": "100% Secure",
-                "description": "All calculations happen locally in your browser"
-            },
-            {
-                "iconPath": "/tools/loan-calculator/features/simple-interface.png",
-                "title": "Simple Interface",
-                "description": "Just enter loan amount, rate, and tenure to get results"
-            },
-            {
-                "iconPath": "/tools/loan-calculator/features/prepayment-option.png",
-                "title": "Prepayment Impact",
-                "description": "Check how extra payments reduce your tenure and interest"
-            }
-        ]
-    },
-    "useCasesSection": {
-        "title": "Who Can Use the Loan Calculator?",
-        "description": "From homebuyers to small business owners, loan planning helps everyone borrow smarter.",
-        "label": "Perfect for Financial Planning",
-        "useCases": [
-            {
-                "icon": "M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6",
-                "title": "Homebuyers",
-                "description": "Estimate monthly mortgage payments before applying for a home loan.",
-                "link": "#homebuyers",
-                "benefits": [
-                    "Plan your home-buying budget accurately",
-                    "Compare different down payment scenarios",
-                    "Understand total interest over the loan term",
-                    "Avoid surprises before signing paperwork"
+        {
+            "id": "loan-calculator",
+            "name": "Loan Calculator",
+            "route": "tools/finance/loan-calculator",
+            "category": "finance-tools",
+            "icon": "tools/loan-calculator/logo.png",
+            "iconAlt": "Loan Calculator",
+            "shortDescription": "Calculate loan EMI, interest & payoff instantly",
+            "longDescription": "Calculate your monthly loan payments, total interest, and full amortization schedule in seconds.\nUnlike other calculators, MyToolTrove runs entirely in your browser,\nmeaning <strong style=\"color: #000;\">your financial details never touch a remote server.</strong>",
+            "buttonText": "Calculate Loan",
+            "rating": "4.9",
+            "reviewsCount": "2",
+            "tags": [
+                "Always Free",
+                "Browser-Based",
+                "Data Secured"
+            ],
+            "aboutSection": {
+                "badgeText": "About Loan Calculator",
+                "badgeIcon": "M12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2",
+                "title": "Free Loan & EMI Calculator\n<strong style=\"color: #3c8cff;\">Fast & </strong><strong style=\"color: #3fb676;\">Accurate</strong>",
+                "description": "Estimate your monthly EMI, total interest payable, and full repayment schedule for any personal, home, auto, or business loan using a standard amortization formula. Calculations run locally in your browser; no signup is required.",
+                "ctaPrimaryText": "Calculate My EMI Now",
+                "ctaNote": "No signup required • 100% free forever",
+                "features": [
+                    {
+                        "title": "100% Local Calculation",
+                        "description": "Your loan amount, income, and personal details never leave your device or touch a server."
+                    },
+                    {
+                        "title": "Instant Results",
+                        "description": "See your EMI, total interest, and total payment update in real time as you adjust inputs."
+                    },
+                    {
+                        "title": "No Daily Limits",
+                        "description": "Run unlimited calculations for as many loan scenarios as you need."
+                    },
+                    {
+                        "title": "Cross-Platform Compatibility",
+                        "description": "Works perfectly on Windows, macOS, Linux, iOS, and Android."
+                    }
                 ],
-                "color": "#dbeafe",
-                "iconColor": "#3b82f6"
+                "visualContent": {
+                    "type": "image",
+                    "src": "/tools/loan-calculator/about/loan-calculator.png",
+                    "alt": "Loan Calculator About Section Preview"
+                }
             },
-            {
-                "icon": "M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1",
-                "title": "Loan Applicants",
-                "description": "Compare personal, auto, or business loan offers before committing.",
-                "link": "#applicants",
-                "benefits": [
-                    "Compare EMIs across multiple lenders",
-                    "Understand true cost of borrowing",
-                    "Test different tenure and rate combinations",
-                    "Make informed borrowing decisions"
-                ],
-                "color": "#d1fae5",
-                "iconColor": "#10b981"
+            "featuresSection": {
+                "label": "Loan Calculator Features",
+                "title": "Everything You Need to Plan Your Loan",
+                "subtitle": "Powerful features to help you understand your loan repayment easily and efficiently.\nBuilt for everyone, completely free to use.",
+                "features": [
+                    {
+                        "iconPath": "/tools/loan-calculator/features/emi-breakdown.png",
+                        "title": "EMI Breakdown",
+                        "description": "See exactly how much of each payment goes to principal vs. interest"
+                    },
+                    {
+                        "iconPath": "/tools/loan-calculator/features/amortization-schedule.png",
+                        "title": "Amortization Schedule",
+                        "description": "View a full month-by-month or year-by-year repayment table"
+                    },
+                    {
+                        "iconPath": "/tools/loan-calculator/features/interest-comparison.png",
+                        "title": "Interest Rate Comparison",
+                        "description": "Compare total interest across different rates and tenures"
+                    },
+                    {
+                        "iconPath": "/tools/loan-calculator/features/100-secure.png",
+                        "title": "100% Secure",
+                        "description": "All calculations happen locally in your browser"
+                    },
+                    {
+                        "iconPath": "/tools/loan-calculator/features/simple-interface.png",
+                        "title": "Simple Interface",
+                        "description": "Just enter loan amount, rate, and tenure to get results"
+                    },
+                    {
+                        "iconPath": "/tools/loan-calculator/features/prepayment-option.png",
+                        "title": "Prepayment Impact",
+                        "description": "Check how extra payments reduce your tenure and interest"
+                    }
+                ]
             },
-            {
-                "icon": "M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z",
-                "title": "Small Businesses",
-                "description": "Model repayment schedules for equipment or working capital loans.",
-                "link": "#businesses",
-                "benefits": [
-                    "Forecast monthly cash flow impact",
-                    "Compare financing options side by side",
-                    "Plan prepayment strategies",
-                    "Support budgeting and reporting"
-                ],
-                "color": "#fef3c7",
-                "iconColor": "#f59e0b"
+            "useCasesSection": {
+                "title": "Who Can Use the Loan Calculator?",
+                "description": "From homebuyers to small business owners, loan planning helps everyone borrow smarter.",
+                "label": "Perfect for Financial Planning",
+                "useCases": [
+                    {
+                        "icon": "M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6",
+                        "title": "Homebuyers",
+                        "description": "Estimate monthly mortgage payments before applying for a home loan.",
+                        "link": "#homebuyers",
+                        "benefits": [
+                            "Plan your home-buying budget accurately",
+                            "Compare different down payment scenarios",
+                            "Understand total interest over the loan term",
+                            "Avoid surprises before signing paperwork"
+                        ],
+                        "color": "#dbeafe",
+                        "iconColor": "#3b82f6"
+                    },
+                    {
+                        "icon": "M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1",
+                        "title": "Loan Applicants",
+                        "description": "Compare personal, auto, or business loan offers before committing.",
+                        "link": "#applicants",
+                        "benefits": [
+                            "Compare EMIs across multiple lenders",
+                            "Understand true cost of borrowing",
+                            "Test different tenure and rate combinations",
+                            "Make informed borrowing decisions"
+                        ],
+                        "color": "#d1fae5",
+                        "iconColor": "#10b981"
+                    },
+                    {
+                        "icon": "M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z",
+                        "title": "Small Businesses",
+                        "description": "Model repayment schedules for equipment or working capital loans.",
+                        "link": "#businesses",
+                        "benefits": [
+                            "Forecast monthly cash flow impact",
+                            "Compare financing options side by side",
+                            "Plan prepayment strategies",
+                            "Support budgeting and reporting"
+                        ],
+                        "color": "#fef3c7",
+                        "iconColor": "#f59e0b"
+                    },
+                    {
+                        "icon": "M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253",
+                        "title": "Financial Advisors",
+                        "description": "Quickly model client loan scenarios during consultations.",
+                        "link": "#advisors",
+                        "benefits": [
+                            "Run live what-if scenarios with clients",
+                            "Illustrate prepayment savings clearly",
+                            "No client data stored or transmitted",
+                            "Fast, reliable, professional-grade output"
+                        ],
+                        "color": "#fce7f3",
+                        "iconColor": "#ec4899"
+                    }
+                ]
             },
-            {
-                "icon": "M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253",
-                "title": "Financial Advisors",
-                "description": "Quickly model client loan scenarios during consultations.",
-                "link": "#advisors",
-                "benefits": [
-                    "Run live what-if scenarios with clients",
-                    "Illustrate prepayment savings clearly",
-                    "No client data stored or transmitted",
-                    "Fast, reliable, professional-grade output"
-                ],
-                "color": "#fce7f3",
-                "iconColor": "#ec4899"
+            "faqSection": {
+                "title": "Frequently Asked Questions",
+                "subtitle": "Got questions? We've got answers.",
+                "accentColor": "#2f84ff",
+                "faqs": [
+                    {
+                        "question": "How do I calculate my loan EMI online for free?",
+                        "answer": "Enter your loan amount, annual interest rate, and tenure into the calculator. It instantly computes your monthly EMI, total interest payable, and total repayment amount using the standard reducing-balance formula."
+                    },
+                    {
+                        "question": "Is it safe to use an online loan calculator?",
+                        "answer": "Yes. Our loan calculator processes everything in your browser. Your loan amount and personal financial details never leave your device or get uploaded to any server."
+                    },
+                    {
+                        "question": "What formula does the loan calculator use?",
+                        "answer": "It uses the standard EMI formula: EMI = P × r × (1+r)^n / ((1+r)^n − 1), where P is principal, r is the monthly interest rate, and n is the number of monthly installments."
+                    },
+                    {
+                        "question": "Can I see a month-by-month amortization schedule?",
+                        "answer": "Yes! The calculator generates a full amortization table showing the principal and interest split for every payment throughout the loan term."
+                    },
+                    {
+                        "question": "Does the calculator account for prepayments?",
+                        "answer": "Yes, you can add extra one-time or recurring payments to instantly see how much interest you save and how much your loan tenure is shortened."
+                    }
+                ]
+            },
+            "instructionsSection": {
+                "title": "How to Calculate Your Loan EMI Online for Free",
+                "badgeText": "Easy 3-Step Process",
+                "description": "Estimating your loan repayment is simple and takes only a few seconds:",
+                "steps": [
+                    {
+                        "image": "tools/loan-calculator/instructions/step-1.png",
+                        "imageAlt": "Enter loan details",
+                        "title": "Enter Loan Details",
+                        "description": "Type in your loan amount, annual interest rate, and repayment tenure in months or years."
+                    },
+                    {
+                        "image": "tools/loan-calculator/instructions/step-2.png",
+                        "imageAlt": "View EMI results",
+                        "title": "View Your Results",
+                        "description": "Instantly see your monthly EMI, total interest payable, and total repayment amount calculated in real time."
+                    },
+                    {
+                        "image": "tools/loan-calculator/instructions/step-3.png",
+                        "imageAlt": "Review amortization schedule",
+                        "title": "Review the Schedule",
+                        "description": "Scroll through the full amortization table to see exactly how each payment reduces your outstanding balance."
+                    }
+                ]
             }
-        ]
-    },
-    "faqSection": {
-        "title": "Frequently Asked Questions",
-        "subtitle": "Got questions? We've got answers.",
-        "accentColor": "#2f84ff",
-        "faqs": [
-            {
-                "question": "How do I calculate my loan EMI online for free?",
-                "answer": "Enter your loan amount, annual interest rate, and tenure into the calculator. It instantly computes your monthly EMI, total interest payable, and total repayment amount using the standard reducing-balance formula."
-            },
-            {
-                "question": "Is it safe to use an online loan calculator?",
-                "answer": "Yes. Our loan calculator processes everything in your browser. Your loan amount and personal financial details never leave your device or get uploaded to any server."
-            },
-            {
-                "question": "What formula does the loan calculator use?",
-                "answer": "It uses the standard EMI formula: EMI = P × r × (1+r)^n / ((1+r)^n − 1), where P is principal, r is the monthly interest rate, and n is the number of monthly installments."
-            },
-            {
-                "question": "Can I see a month-by-month amortization schedule?",
-                "answer": "Yes! The calculator generates a full amortization table showing the principal and interest split for every payment throughout the loan term."
-            },
-            {
-                "question": "Does the calculator account for prepayments?",
-                "answer": "Yes, you can add extra one-time or recurring payments to instantly see how much interest you save and how much your loan tenure is shortened."
-            }
-        ]
-    },
-    "instructionsSection": {
-        "title": "How to Calculate Your Loan EMI Online for Free",
-        "badgeText": "Easy 3-Step Process",
-        "description": "Estimating your loan repayment is simple and takes only a few seconds:",
-        "steps": [
-            {
-                "image": "tools/loan-calculator/instructions/step-1.png",
-                "imageAlt": "Enter loan details",
-                "title": "Enter Loan Details",
-                "description": "Type in your loan amount, annual interest rate, and repayment tenure in months or years."
-            },
-            {
-                "image": "tools/loan-calculator/instructions/step-2.png",
-                "imageAlt": "View EMI results",
-                "title": "View Your Results",
-                "description": "Instantly see your monthly EMI, total interest payable, and total repayment amount calculated in real time."
-            },
-            {
-                "image": "tools/loan-calculator/instructions/step-3.png",
-                "imageAlt": "Review amortization schedule",
-                "title": "Review the Schedule",
-                "description": "Scroll through the full amortization table to see exactly how each payment reduces your outstanding balance."
-            }
-        ]
-    }
-},
+        },
         {
             "id": "pdf-merger",
             "name": "PDF Merger",
@@ -226,7 +226,7 @@
                 "title": "Merge PDF Files\nOnline, <strong style=\"color: #3c8cff;\">Fast & </strong><strong style=\"color: #3fb676;\">Secure</strong>",
                 "description": "Combine multiple PDF files into one professional document instantly. By utilizing WebAssembly (WASM), our tool processes your files entirely within your browser, ensuring your sensitive data never touches a remote server.",
                 "ctaPrimaryText": "Start Merging Now",
-                "ctaNote": "No signup required \u2022 100% free forever",
+                "ctaNote": "No signup required • 100% free forever",
                 "features": [
                     {
                         "title": "100% Local Processing",
@@ -238,7 +238,7 @@
                     },
                     {
                         "title": "No Daily Limits",
-                        "description": "Combine 2 files or 200\u2014there are no daily quotas or hidden paywalls."
+                        "description": "Combine 2 files or 200—there are no daily quotas or hidden paywalls."
                     },
                     {
                         "title": "Cross-Platform Compatibility",
@@ -421,40 +421,70 @@
                         "feature": "Data Privacy",
                         "description": "Ensures your sensitive files remain on your local machine throughout the process.",
                         "values": [
-                            ["Yes", "Your files are processed entirely in the browser, never uploaded to any servers."],
-                            ["No", "Files are uploaded to remote servers for processing."]
+                            [
+                                "Yes",
+                                "Your files are processed entirely in the browser, never uploaded to any servers."
+                            ],
+                            [
+                                "No",
+                                "Files are uploaded to remote servers for processing."
+                            ]
                         ]
                     },
                     {
                         "feature": "Processing Speed",
                         "description": "The time it takes to combine your PDFs into a single final document.",
                         "values": [
-                            ["Yes", "Instant processing with no upload or download wait times."],
-                            ["No", "Slower processing dependent on internet upload and download speeds."]
+                            [
+                                "Yes",
+                                "Instant processing with no upload or download wait times."
+                            ],
+                            [
+                                "No",
+                                "Slower processing dependent on internet upload and download speeds."
+                            ]
                         ]
                     },
                     {
                         "feature": "Daily Limits",
                         "description": "The number of documents or merging tasks you can perform each day.",
                         "values": [
-                            ["Yes", "Completely unlimited; merge as many files as you need, whenever you want."],
-                            ["No", "Restrictive daily quotas (e.g., only 2-5 tasks per day) or hidden paywalls."]
+                            [
+                                "Yes",
+                                "Completely unlimited; merge as many files as you need, whenever you want."
+                            ],
+                            [
+                                "No",
+                                "Restrictive daily quotas (e.g., only 2-5 tasks per day) or hidden paywalls."
+                            ]
                         ]
                     },
                     {
                         "feature": "Security Risk",
                         "description": "The potential for data breaches or unauthorized access to your documents.",
                         "values": [
-                            ["Yes", "Zero server-side breach risk since data never leaves your device."],
-                            ["No", "Persistent risk of server-side data leaks and unauthorized access."]
+                            [
+                                "Yes",
+                                "Zero server-side breach risk since data never leaves your device."
+                            ],
+                            [
+                                "No",
+                                "Persistent risk of server-side data leaks and unauthorized access."
+                            ]
                         ]
                     },
                     {
                         "feature": "Registration",
                         "description": "Whether an account or email registration is required to access the tool.",
                         "values": [
-                            ["Yes", "Never required; start merging immediately without any signup."],
-                            ["No", "Often requires registration or payment for 'Pro' features."]
+                            [
+                                "Yes",
+                                "Never required; start merging immediately without any signup."
+                            ],
+                            [
+                                "No",
+                                "Often requires registration or payment for 'Pro' features."
+                            ]
                         ]
                     }
                 ]
@@ -492,7 +522,7 @@
                 "title": "Master with GANN Hexagon Support & Resistance Calculator",
                 "description": "Calculate precise support and resistance levels using GANN's hexagonal geometry. Designed for quantitative traders, all calculations are performed locally to protect your proprietary trading strategies.",
                 "ctaPrimaryText": "Start Calculating Now",
-                "ctaNote": "No signup required \u2022 100% free forever",
+                "ctaNote": "No signup required • 100% free forever",
                 "features": [
                     {
                         "title": "Strategy Confidentiality",
@@ -671,6 +701,25 @@
                         "answer": "This calculator works with any numerical scale - stocks, forex, commodities, cryptocurrencies, or any numerical analysis. It's particularly popular among technical analysts and swing traders."
                     }
                 ]
+            },
+            "instructionsSection": {
+                "title": "How to use the GANN Hexagonal Support & Resistance Calculator",
+                "badgeText": "How to use",
+                "description": "Follow these steps to use the tool. File and input processing happens in your browser where applicable.",
+                "steps": [
+                    {
+                        "image": "/favicon.svg",
+                        "imageAlt": "",
+                        "title": "Enter your details",
+                        "description": "Enter the price and date parameters required by the calculator."
+                    },
+                    {
+                        "image": "/favicon.svg",
+                        "imageAlt": "",
+                        "title": "Generate and review",
+                        "description": "Choose the calculation options and generate the support and resistance levels."
+                    }
+                ]
             }
         },
         {
@@ -696,7 +745,7 @@
                 "title": "Build Your Professional Resume in Minutes",
                 "description": "Create an ATS-optimized professional resume in minutes. Your personal identification information (PII) is stored only in your browser's local cache, ensuring your career data la remains private.",
                 "ctaPrimaryText": "Start Building Now",
-                "ctaNote": "No signup required \u2022 100% free forever",
+                "ctaNote": "No signup required • 100% free forever",
                 "features": [
                     {
                         "title": "PII Data Protection",
@@ -847,6 +896,25 @@
                         "answer": "We offer multiple professional templates including Modern designs for creative industries and ATS-Optimized formats for traditional corporate applications. You can switch templates anytime."
                     }
                 ]
+            },
+            "instructionsSection": {
+                "title": "How to use the Resume Builder",
+                "badgeText": "How to use",
+                "description": "Follow these steps to use the tool. File and input processing happens in your browser where applicable.",
+                "steps": [
+                    {
+                        "image": "/favicon.svg",
+                        "imageAlt": "",
+                        "title": "Enter your details",
+                        "description": "Enter your contact details, experience, education, and skills in the resume form."
+                    },
+                    {
+                        "image": "/favicon.svg",
+                        "imageAlt": "",
+                        "title": "Generate and review",
+                        "description": "Choose a template, review the preview, and export your resume."
+                    }
+                ]
             }
         },
         {
@@ -872,7 +940,7 @@
                 "title": "Compress PDF Files\nFast, Secure & \nWithout Losing Quality",
                 "description": "Reduce the size of your PDF documents while preserving high fidelity. Our client-side compression engine ensures no server-side artifacts are introduced and your private documents remain on your device.",
                 "ctaPrimaryText": "Compress Your PDF",
-                "ctaNote": "No signup required \u2022 100% free forever",
+                "ctaNote": "No signup required • 100% free forever",
                 "features": [
                     {
                         "title": "Zero Server Uploads",
@@ -1031,6 +1099,25 @@
                         "answer": "Our smart compression maintains the best possible quality while reducing file size."
                     }
                 ]
+            },
+            "instructionsSection": {
+                "title": "How to use the PDF Compressor",
+                "badgeText": "How to use",
+                "description": "Follow these steps to use the tool. File and input processing happens in your browser where applicable.",
+                "steps": [
+                    {
+                        "image": "/favicon.svg",
+                        "imageAlt": "",
+                        "title": "Enter your details",
+                        "description": "Select a PDF file from your device and choose the available compression settings."
+                    },
+                    {
+                        "image": "/favicon.svg",
+                        "imageAlt": "",
+                        "title": "Generate and review",
+                        "description": "Run compression and download the result created in your browser."
+                    }
+                ]
             }
         },
         {
@@ -1056,7 +1143,7 @@
                 "title": "Compress Images in Seconds",
                 "description": "Optimize your images for the web without sacrificing quality. We use browser-based processing to shrink image sizes immediately, meaning your metadata and images are never stored on a remote server.",
                 "ctaPrimaryText": "Compress Your Images",
-                "ctaNote": "No signup required \u2022 100% free forever",
+                "ctaNote": "No signup required • 100% free forever",
                 "features": [
                     {
                         "title": "Local Metadata Safety",
@@ -1215,6 +1302,25 @@
                         "answer": "Our smart compression maintains the best balance between file size and image quality."
                     }
                 ]
+            },
+            "instructionsSection": {
+                "title": "How to use the Image Compressor",
+                "badgeText": "How to use",
+                "description": "Follow these steps to use the tool. File and input processing happens in your browser where applicable.",
+                "steps": [
+                    {
+                        "image": "/favicon.svg",
+                        "imageAlt": "",
+                        "title": "Enter your details",
+                        "description": "Select an image from your device and choose the desired output quality."
+                    },
+                    {
+                        "image": "/favicon.svg",
+                        "imageAlt": "",
+                        "title": "Generate and review",
+                        "description": "Compress the image, compare the result, and download it."
+                    }
+                ]
             }
         },
         {
@@ -1240,7 +1346,7 @@
                 "title": "Format JSON in Seconds",
                 "description": "Clean and validate messy JSON code instantly. Built for developers, our formatter processes everything locally, guaranteeing that your API keys, production tokens, and sensitive data are never transmitted.",
                 "ctaPrimaryText": "Format Your JSON",
-                "ctaNote": "No signup required \u2022 100% free forever",
+                "ctaNote": "No signup required • 100% free forever",
                 "features": [
                     {
                         "title": "Zero Leak Guarantee",
@@ -1397,6 +1503,25 @@
                         "answer": "Yes! Our tool can also minify JSON by removing all unnecessary whitespace, which is useful for reducing file size in production."
                     }
                 ]
+            },
+            "instructionsSection": {
+                "title": "How to use the JSON Formatter",
+                "badgeText": "How to use",
+                "description": "Follow these steps to use the tool. File and input processing happens in your browser where applicable.",
+                "steps": [
+                    {
+                        "image": "/favicon.svg",
+                        "imageAlt": "",
+                        "title": "Enter your details",
+                        "description": "Paste or enter JSON in the editor."
+                    },
+                    {
+                        "image": "/favicon.svg",
+                        "imageAlt": "",
+                        "title": "Generate and review",
+                        "description": "Format or validate the JSON and copy the result."
+                    }
+                ]
             }
         },
         {
@@ -1422,7 +1547,7 @@
                 "title": "Generate QR Codes Instantly",
                 "description": "Create high-resolution QR codes for URLs and text instantly. Our generator uses local processing to ensure your links are generated without tracking or server-side logs.",
                 "ctaPrimaryText": "Generate QR Code",
-                "ctaNote": "No signup required \u2022 100% free forever",
+                "ctaNote": "No signup required • 100% free forever",
                 "features": [
                     {
                         "title": "Zero-Pixel Tracking",
@@ -1572,6 +1697,25 @@
                     {
                         "question": "Can I use QR codes for commercial purposes?",
                         "answer": "Yes! The QR codes you generate are completely yours to use for any purpose - personal, commercial, or promotional."
+                    }
+                ]
+            },
+            "instructionsSection": {
+                "title": "How to use the QR Code Generator",
+                "badgeText": "How to use",
+                "description": "Follow these steps to use the tool. File and input processing happens in your browser where applicable.",
+                "steps": [
+                    {
+                        "image": "/favicon.svg",
+                        "imageAlt": "",
+                        "title": "Enter your details",
+                        "description": "Enter the text or link you want to encode and choose appearance options."
+                    },
+                    {
+                        "image": "/favicon.svg",
+                        "imageAlt": "",
+                        "title": "Generate and review",
+                        "description": "Generate the QR code and download the image."
                     }
                 ]
             }
@@ -1767,6 +1911,559 @@
                         "imageAlt": "Copy command",
                         "title": "Copy & Execute",
                         "description": "Your complete command appears in real-time. Copy it to your clipboard and paste it into your terminal."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "dep-graph-viewer",
+            "name": "Dependency Graph Viewer",
+            "route": "tools/developer/dep-graph-viewer",
+            "category": "developer-tools",
+            "icon": "tools/dep-graph-viewer/logo.png",
+            "iconAlt": "Dependency Graph Viewer Tool",
+            "shortDescription": "Visualize package.json dependencies as an interactive graph",
+            "longDescription": "Upload or paste your <strong>package.json</strong> to instantly visualize your project's dependency tree as an interactive force-directed graph. Explore dependencies, devDependencies, peerDependencies, and optionalDependencies with color-coded nodes, hover details, and zoom/pan navigation. <strong style=\"color: #000;\">100% browser-based — your files stay on your device.</strong>",
+            "buttonText": "Visualize Dependencies",
+            "rating": "4.9",
+            "reviewsCount": "1",
+            "tags": [
+                "Always Free",
+                "Browser-Based",
+                "Data Secured"
+            ],
+            "aboutSection": {
+                "badgeText": "About Dependency Graph Viewer",
+                "badgeIcon": "M12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2",
+                "title": "Interactive Dependency Visualizer\n<strong style=\"color: #3c8cff;\">Explore & </strong><strong style=\"color: #3fb676;\">Understand</strong>",
+                "description": "Instantly see how your project's dependencies connect. Upload a package.json and get a beautiful interactive graph showing every dependency, devDependency, peerDependency, and optionalDependency — with color coding, filtering, hover details, and zoom/pan controls. Like npmgraph.js.org, but runs entirely in your browser.",
+                "ctaPrimaryText": "Visualize My Dependencies",
+                "ctaNote": "No signup required • 100% free forever",
+                "features": [
+                    {
+                        "title": "Force-Directed Graph",
+                        "description": "Beautiful physics-based layout that automatically arranges your dependencies for optimal readability."
+                    },
+                    {
+                        "title": "Color-Coded by Type",
+                        "description": "Dependencies, devDependencies, peerDependencies, and optionalDependencies are each color-coded for instant recognition."
+                    },
+                    {
+                        "title": "Interactive Exploration",
+                        "description": "Hover to see details, drag nodes to rearrange, zoom and pan to explore large dependency trees."
+                    },
+                    {
+                        "title": "100% Client-Side",
+                        "description": "Your package.json never leaves your browser. No data is uploaded or stored on any server."
+                    }
+                ],
+                "visualContent": {
+                    "type": "image",
+                    "src": "/tools/dep-graph-viewer/about/dep-graph-viewer.png",
+                    "alt": "Dependency Graph Viewer About Section Preview"
+                }
+            },
+            "featuresSection": {
+                "label": "Graph Viewer Features",
+                "title": "See Your Dependencies Clearly",
+                "subtitle": "A powerful visualization tool that transforms your package.json into an interactive dependency graph.\nBuilt for developers who want to understand their project's architecture at a glance.",
+                "features": [
+                    {
+                        "title": "Force-Directed Layout",
+                        "description": "Physics-based graph layout that automatically positions nodes for clarity"
+                    },
+                    {
+                        "title": "Dependency Filtering",
+                        "description": "Toggle visibility of deps, devDeps, peerDeps, and optionalDeps independently"
+                    },
+                    {
+                        "title": "Interactive Nodes",
+                        "description": "Drag, hover, and click nodes to explore relationships and view details"
+                    },
+                    {
+                        "title": "Zoom & Pan",
+                        "description": "Smooth zoom and pan controls to navigate through large dependency trees"
+                    },
+                    {
+                        "title": "Stats Dashboard",
+                        "description": "See total counts, breakdown by type, and a searchable dependency list"
+                    },
+                    {
+                        "title": "Export Options",
+                        "description": "Copy dependency list or export for your documentation needs"
+                    }
+                ]
+            },
+            "useCasesSection": {
+                "title": "Who Can Use the Dependency Graph Viewer?",
+                "description": "From solo developers to enterprise teams, understanding your dependency tree helps everyone build better software.",
+                "label": "Perfect for Every Developer",
+                "useCases": [
+                    {
+                        "icon": "M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.066 2.573c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.573 1.066c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.066-2.573c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z M15 12a3 3 0 11-6 0 3 3 0 016 0z",
+                        "title": "Project Maintainers",
+                        "description": "Audit your dependency tree to find bloat, duplicates, or outdated packages.",
+                        "link": "#maintainers",
+                        "benefits": [
+                            "Spot unnecessary or redundant dependencies",
+                            "Understand the full scope of your dependency tree",
+                            "Plan dependency updates and migrations",
+                            "Document your project architecture visually"
+                        ],
+                        "color": "#dbeafe",
+                        "iconColor": "#3b82f6"
+                    },
+                    {
+                        "icon": "M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z",
+                        "title": "Team Leads",
+                        "description": "Review pull requests and onboard new team members with visual dependency maps.",
+                        "link": "#teamleads",
+                        "benefits": [
+                            "Onboard new developers with visual context",
+                            "Review dependency changes in PRs",
+                            "Communicate architecture decisions clearly",
+                            "Identify security-critical dependencies"
+                        ],
+                        "color": "#d1fae5",
+                        "iconColor": "#10b981"
+                    },
+                    {
+                        "icon": "M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z",
+                        "title": "Security Engineers",
+                        "description": "Identify dependency chains that might introduce vulnerabilities.",
+                        "link": "#security",
+                        "benefits": [
+                            "Map the full dependency supply chain",
+                            "Identify direct vs transitive risk",
+                            "Audit dependency types and scope",
+                            "Support compliance documentation"
+                        ],
+                        "color": "#fef3c7",
+                        "iconColor": "#f59e0b"
+                    },
+                    {
+                        "icon": "M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253",
+                        "title": "Students & Learners",
+                        "description": "Explore how real-world projects organize their dependencies.",
+                        "link": "#students",
+                        "benefits": [
+                            "Learn how dependencies connect in real projects",
+                            "Understand the npm ecosystem visually",
+                            "Explore open-source project structures",
+                            "Build intuition for package management"
+                        ],
+                        "color": "#fce7f3",
+                        "iconColor": "#ec4899"
+                    }
+                ]
+            },
+            "faqSection": {
+                "title": "Frequently Asked Questions",
+                "subtitle": "Got questions? We've got answers.",
+                "accentColor": "#2f84ff",
+                "faqs": [
+                    {
+                        "question": "What file formats does the Dependency Graph Viewer support?",
+                        "answer": "The tool accepts standard package.json files. You can either upload a file directly or paste the JSON content into the input area."
+                    },
+                    {
+                        "question": "Is my package.json data sent to any server?",
+                        "answer": "No. The entire tool runs in your browser. Your package.json content is parsed and visualized locally — nothing is uploaded or transmitted."
+                    },
+                    {
+                        "question": "What dependency types are shown in the graph?",
+                        "answer": "The graph shows four types: dependencies (blue), devDependencies (orange), peerDependencies (purple), and optionalDependencies (green). Each type is color-coded and can be filtered independently."
+                    },
+                    {
+                        "question": "Can I interact with the graph?",
+                        "answer": "Yes! You can drag nodes to rearrange them, hover over nodes to see package names and versions, zoom with the mouse wheel, and pan by dragging the background."
+                    },
+                    {
+                        "question": "How does this compare to npmgraph.js.org?",
+                        "answer": "Our tool provides a similar visual experience for exploring package.json dependencies. It runs entirely in your browser with no network requests required, focuses on your direct dependencies, and offers a clean, modern UI with filtering and stats."
+                    }
+                ]
+            },
+            "instructionsSection": {
+                "title": "How to Visualize Your Dependency Graph",
+                "badgeText": "Easy 3-Step Process",
+                "description": "See your project's dependency tree in seconds:",
+                "steps": [
+                    {
+                        "image": "tools/dep-graph-viewer/instructions/step-1.png",
+                        "imageAlt": "Upload package.json",
+                        "title": "Upload or Paste package.json",
+                        "description": "Drag and drop your package.json file, click to browse, or paste the JSON content directly."
+                    },
+                    {
+                        "image": "tools/dep-graph-viewer/instructions/step-2.png",
+                        "imageAlt": "Explore the graph",
+                        "title": "Explore the Interactive Graph",
+                        "description": "Your dependencies appear as an interactive force-directed graph. Drag, zoom, pan, and hover to explore."
+                    },
+                    {
+                        "image": "tools/dep-graph-viewer/instructions/step-3.png",
+                        "imageAlt": "Review stats",
+                        "title": "Review Stats & Filter",
+                        "description": "Check the stats panel for dependency counts, filter by type, and search for specific packages."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "emi-prepayment-calculator",
+            "name": "EMI Prepayment Calculator",
+            "route": "tools/finance/emi-prepayment-calculator",
+            "category": "finance-tools",
+            "icon": "favicon.svg",
+            "iconAlt": "EMI Prepayment Calculator",
+            "shortDescription": "Compare loan interest and payoff time before and after a one-time or recurring prepayment.",
+            "longDescription": "Prepayment amount, date, and frequency determine an estimate of interest saved and the updated amortization schedule.",
+            "buttonText": "Calculate",
+            "rating": "",
+            "reviewsCount": "",
+            "tags": [
+                "Finance",
+                "India",
+                "Browser-Based",
+                "Free"
+            ],
+            "instructionsSection": {
+                "title": "How to use the EMI Prepayment Calculator",
+                "badgeText": "How to use",
+                "description": "Enter the requested figures and review your estimate. Calculations run locally in your browser.",
+                "steps": [
+                    {
+                        "image": "",
+                        "imageAlt": "",
+                        "title": "Enter your details",
+                        "description": "Compare loan interest and payoff time before and after a one-time or recurring prepayment."
+                    },
+                    {
+                        "image": "",
+                        "imageAlt": "",
+                        "title": "Calculate and review",
+                        "description": "Select Calculate to see the estimate, breakdown, and projection."
+                    }
+                ]
+            },
+            "faqSection": {
+                "title": "Frequently Asked Questions",
+                "subtitle": "Questions about estimates, prepayment choices and checking your lender’s terms.",
+                "accentColor": "#2f84ff",
+                "faqs": [
+                    {
+                        "question": "How does an EMI prepayment reduce interest?",
+                        "answer": "A part-payment reduces the outstanding principal, so later interest under a reducing-balance schedule is calculated on a smaller balance. The size of the effect depends on the amount, date, interest rate and remaining term. This calculator compares two modelled schedules with the same entered rate; your lender may calculate dates, rounding and payment allocation differently, so use its revised schedule for the exact result."
+                    },
+                    {
+                        "question": "Should I reduce my EMI or shorten the loan tenure?",
+                        "answer": "Keeping the EMI unchanged generally pays down the remaining principal faster after a part-payment, while reducing the EMI can ease each month’s cash flow. Which is suitable depends on your budget, other debts, savings and loan terms. This calculator lets you compare the tenure-reduction option with a revised EMI estimate, but it does not account for the value of liquidity or your personal financial circumstances."
+                    },
+                    {
+                        "question": "Can I make a recurring monthly prepayment?",
+                        "answer": "Yes. Enter the extra amount, choose the month it begins and select “Repeat prepayment monthly.” The model then adds that amount to the regular EMI from that month until the balance is repaid. It assumes you make every extra payment on schedule and that the lender applies it to principal. Confirm the lender’s permitted frequency, minimum amount and crediting date before relying on the projection."
+                    },
+                    {
+                        "question": "Does the calculator include RBI prepayment charges?",
+                        "answer": "No. The result models principal and interest only; it does not decide whether a lender may charge you. RBI directions depend on factors such as when a loan was sanctioned or renewed, whether it is floating or fixed, its purpose, borrower and regulated-entity category. Read the current RBI directions and your loan documents, then ask the lender to confirm any applicable charge for your specific account."
+                    },
+                    {
+                        "question": "Why does my lender’s payoff amount differ from this estimate?",
+                        "answer": "The estimate assumes a constant rate and regular monthly payments, and it does not include lender-specific payment dates, daily interest, rounding, rate changes, fees, insurance or other account adjustments. The balance you enter may also differ from the lender’s principal balance on the actual prepayment date. Use the latest loan statement and request a dated part-payment illustration or revised amortization schedule from your lender."
+                    },
+                    {
+                        "question": "What figures should I enter for a loan already in repayment?",
+                        "answer": "Start with the outstanding principal shown on your latest statement, then enter the current annual rate and remaining tenure rather than the original loan amount and full term. Use the actual EMI start date if known, and choose the expected date the lender will receive and apply the extra payment. Because rate resets or a payment close to the monthly due date can change the schedule, compare the estimate with a lender-provided statement."
+                    },
+                    {
+                        "question": "Is an EMI prepayment always the best use of spare money?",
+                        "answer": "Not necessarily. A prepayment can reduce future interest, but it also moves cash into a loan balance and may reduce money available for emergencies or near-term needs. Compare the estimated interest avoided with other high-cost debt, your savings buffer, loan terms and personal priorities. This calculator does not predict investment returns, taxes or future rate changes and cannot determine what choice is right for you."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "debt-free-date-calculator",
+            "name": "Debt-Free Date Calculator",
+            "route": "tools/finance/debt-free-date-calculator",
+            "category": "finance-tools",
+            "icon": "favicon.svg",
+            "iconAlt": "Debt-Free Date Calculator",
+            "shortDescription": "Compare Avalanche and Snowball payoff strategies for multiple Indian loans and credit cards.",
+            "longDescription": "Add loan balances, interest rates, minimum EMIs, and extra monthly payments to estimate payoff dates, interest, and order.",
+            "buttonText": "Calculate",
+            "rating": "",
+            "reviewsCount": "",
+            "tags": [
+                "Finance",
+                "India",
+                "Browser-Based",
+                "Free"
+            ],
+            "instructionsSection": {
+                "title": "How to use the Debt-Free Date Calculator",
+                "badgeText": "How to use",
+                "description": "Enter the requested figures and review your estimate. Calculations run locally in your browser.",
+                "steps": [
+                    {
+                        "image": "",
+                        "imageAlt": "",
+                        "title": "Enter your details",
+                        "description": "Compare Avalanche and Snowball payoff strategies for multiple Indian loans and credit cards."
+                    },
+                    {
+                        "image": "",
+                        "imageAlt": "",
+                        "title": "Calculate and review",
+                        "description": "Select Calculate to see the estimate, breakdown, and projection."
+                    }
+                ]
+            },
+            "faqSection": {
+                "title": "Frequently Asked Questions",
+                "subtitle": "Common questions about the Debt-Free Date Calculator.",
+                "accentColor": "#2f84ff",
+                "faqs": [
+                    {
+                        "question": "What is the Avalanche method?",
+                        "answer": "It directs extra payments to the debt with the highest interest rate after minimum payments are made."
+                    },
+                    {
+                        "question": "What is the Snowball method?",
+                        "answer": "It directs extra payments to the smallest outstanding balance after minimum payments."
+                    },
+                    {
+                        "question": "Are the dates guaranteed?",
+                        "answer": "No. Results are estimates based on the balances, rates, minimum payments, and extra amount entered."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "loan-comparison-calculator",
+            "name": "Loan Comparison Calculator",
+            "route": "tools/finance/loan-comparison-calculator",
+            "category": "finance-tools",
+            "icon": "favicon.svg",
+            "iconAlt": "Loan Comparison Calculator",
+            "shortDescription": "Compare two or three Indian loan offers by EMI, total interest, processing fee, and total cost.",
+            "longDescription": "Enter amount, rate, tenure, and processing fee for each offer to compare borrowing costs side by side.",
+            "buttonText": "Calculate",
+            "rating": "",
+            "reviewsCount": "",
+            "tags": [
+                "Finance",
+                "India",
+                "Browser-Based",
+                "Free"
+            ],
+            "instructionsSection": {
+                "title": "How to use the Loan Comparison Calculator",
+                "badgeText": "How to use",
+                "description": "Enter the requested figures and review your estimate. Calculations run locally in your browser.",
+                "steps": [
+                    {
+                        "image": "",
+                        "imageAlt": "",
+                        "title": "Enter your details",
+                        "description": "Compare two or three Indian loan offers by EMI, total interest, processing fee, and total cost."
+                    },
+                    {
+                        "image": "",
+                        "imageAlt": "",
+                        "title": "Calculate and review",
+                        "description": "Select Calculate to see the estimate, breakdown, and projection."
+                    }
+                ]
+            },
+            "faqSection": {
+                "title": "Frequently Asked Questions",
+                "subtitle": "Common questions about the Loan Comparison Calculator.",
+                "accentColor": "#2f84ff",
+                "faqs": [
+                    {
+                        "question": "What costs are compared?",
+                        "answer": "The calculator estimates monthly EMI, total interest, processing fee, and total repayment cost."
+                    },
+                    {
+                        "question": "Can I compare different tenures?",
+                        "answer": "Yes. Each offer can have its own amount, rate, tenure, and processing fee."
+                    },
+                    {
+                        "question": "Does this include all lender charges?",
+                        "answer": "Only the processing fee you enter is included; check the lender for other charges and terms."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "gst-calculator-india",
+            "name": "GST Calculator (India)",
+            "route": "tools/finance/gst-calculator-india",
+            "category": "finance-tools",
+            "icon": "favicon.svg",
+            "iconAlt": "GST Calculator (India)",
+            "shortDescription": "Add or remove Indian GST at 5%, 12%, 18%, 28%, or a custom rate, including CGST and SGST split.",
+            "longDescription": "Enter an amount, choose a GST rate and whether to add or remove tax, then view the tax split and total.",
+            "buttonText": "Calculate",
+            "rating": "",
+            "reviewsCount": "",
+            "tags": [
+                "Finance",
+                "India",
+                "Browser-Based",
+                "Free"
+            ],
+            "instructionsSection": {
+                "title": "How to use the GST Calculator (India)",
+                "badgeText": "How to use",
+                "description": "Enter the requested figures and review your estimate. Calculations run locally in your browser.",
+                "steps": [
+                    {
+                        "image": "",
+                        "imageAlt": "",
+                        "title": "Enter your details",
+                        "description": "Add or remove Indian GST at 5%, 12%, 18%, 28%, or a custom rate, including CGST and SGST split."
+                    },
+                    {
+                        "image": "",
+                        "imageAlt": "",
+                        "title": "Calculate and review",
+                        "description": "Select Calculate to see the estimate, breakdown, and projection."
+                    }
+                ]
+            },
+            "faqSection": {
+                "title": "Frequently Asked Questions",
+                "subtitle": "Common questions about the GST Calculator (India).",
+                "accentColor": "#2f84ff",
+                "faqs": [
+                    {
+                        "question": "Which GST rates are included?",
+                        "answer": "The calculator includes 5%, 12%, 18%, and 28%, plus a custom rate."
+                    },
+                    {
+                        "question": "How is GST split?",
+                        "answer": "For an intra-state example, GST is split equally into CGST and SGST. Inter-state IGST is not calculated here."
+                    },
+                    {
+                        "question": "Can I remove GST from a tax-inclusive amount?",
+                        "answer": "Yes. Choose Remove GST and enter the inclusive total."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "sip-calculator",
+            "name": "SIP Calculator",
+            "route": "tools/finance/sip-calculator",
+            "category": "finance-tools",
+            "icon": "favicon.svg",
+            "iconAlt": "SIP Calculator",
+            "shortDescription": "Estimate the future value, contributions, and year-wise growth of a monthly SIP investment.",
+            "longDescription": "Enter the monthly investment, assumed annual return, and duration to view an estimated projection.",
+            "buttonText": "Calculate",
+            "rating": "",
+            "reviewsCount": "",
+            "tags": [
+                "Finance",
+                "India",
+                "Browser-Based",
+                "Free"
+            ],
+            "instructionsSection": {
+                "title": "How to use the SIP Calculator",
+                "badgeText": "How to use",
+                "description": "Enter the requested figures and review your estimate. Calculations run locally in your browser.",
+                "steps": [
+                    {
+                        "image": "",
+                        "imageAlt": "",
+                        "title": "Enter your details",
+                        "description": "Estimate the future value, contributions, and year-wise growth of a monthly SIP investment."
+                    },
+                    {
+                        "image": "",
+                        "imageAlt": "",
+                        "title": "Calculate and review",
+                        "description": "Select Calculate to see the estimate, breakdown, and projection."
+                    }
+                ]
+            },
+            "faqSection": {
+                "title": "Frequently Asked Questions",
+                "subtitle": "Common questions about the SIP Calculator.",
+                "accentColor": "#2f84ff",
+                "faqs": [
+                    {
+                        "question": "How is SIP value estimated?",
+                        "answer": "It compounds a monthly contribution at the assumed annual return converted to a monthly rate."
+                    },
+                    {
+                        "question": "Are returns guaranteed?",
+                        "answer": "No. Market returns vary and the assumed return is only an input for estimation."
+                    },
+                    {
+                        "question": "Does this account for tax or fees?",
+                        "answer": "No. Tax, expense ratios, and transaction costs are not included."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "fd-calculator",
+            "name": "FD Calculator",
+            "route": "tools/finance/fd-calculator",
+            "category": "finance-tools",
+            "icon": "favicon.svg",
+            "iconAlt": "FD Calculator",
+            "shortDescription": "Estimate fixed deposit maturity value and year-wise growth with configurable compounding.",
+            "longDescription": "Enter the deposit, annual rate, tenure, and compounding frequency to estimate maturity proceeds.",
+            "buttonText": "Calculate",
+            "rating": "",
+            "reviewsCount": "",
+            "tags": [
+                "Finance",
+                "India",
+                "Browser-Based",
+                "Free"
+            ],
+            "instructionsSection": {
+                "title": "How to use the FD Calculator",
+                "badgeText": "How to use",
+                "description": "Enter the requested figures and review your estimate. Calculations run locally in your browser.",
+                "steps": [
+                    {
+                        "image": "",
+                        "imageAlt": "",
+                        "title": "Enter your details",
+                        "description": "Estimate fixed deposit maturity value and year-wise growth with configurable compounding."
+                    },
+                    {
+                        "image": "",
+                        "imageAlt": "",
+                        "title": "Calculate and review",
+                        "description": "Select Calculate to see the estimate, breakdown, and projection."
+                    }
+                ]
+            },
+            "faqSection": {
+                "title": "Frequently Asked Questions",
+                "subtitle": "Common questions about the FD Calculator.",
+                "accentColor": "#2f84ff",
+                "faqs": [
+                    {
+                        "question": "How is FD maturity estimated?",
+                        "answer": "It applies the selected compounding frequency to the entered principal, rate, and tenure."
+                    },
+                    {
+                        "question": "Does this cover bank tax deductions?",
+                        "answer": "No. TDS, tax, premature withdrawal, and institution-specific terms are not included."
+                    },
+                    {
+                        "question": "Are FD rates guaranteed?",
+                        "answer": "Rates and terms are set by the institution; verify current terms before investing."
                     }
                 ]
             }

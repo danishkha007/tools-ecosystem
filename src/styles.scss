@@ -5,6 +5,8 @@
 // custom components at https://material.angular.dev/guide/theming
 @use '@angular/material' as mat;
 
+
+
 html {
   height: 100%;
   scroll-behavior: smooth;
@@ -30,12 +32,18 @@ body {
   // Angular Material's system-level CSS variables. Learn more about these
   // variables at https://material.angular.dev/guide/system-variables
   background-color: var(--mat-sys-surface);
-  background-color: #ffffff;
+  background-color: #f6f6f6;
   color: var(--mat-sys-on-surface);
   font: var(--mat-sys-body-medium);
 
   // Reset the user agent margin.
   margin: 0;
   height: 100%;
+}
+
+input:not([type='checkbox']):not([type='radio']),
+select,
+textarea {
+  font-size: 16px !important;
 }
 /* You can add global styles to this file, and also import other style files */
