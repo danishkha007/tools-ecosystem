@@ -321,6 +321,7 @@ $success-color: #22c55e;
     .nav-btn {
       display: flex;
       align-items: center;
+      min-height: 44px;
       gap: 0.5rem;
       padding: 0.625rem 1.25rem;
       border: none;
@@ -441,6 +442,7 @@ $success-color: #22c55e;
       }
 
       select {
+        min-height: 44px;
         padding: 0.375rem 2rem 0.375rem 0.625rem;
         border: 1.5px solid $border-color;
         border-radius: 8px;
@@ -581,6 +583,23 @@ $success-color: #22c55e;
       }
     }
   }
+}
+
+@media (max-width: 640px) {
+  .preview-header {
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .preview-header .template-selector {
+    flex: 1 1 100%;
+    flex-wrap: wrap;
+    min-width: 0;
+  }
+
+  .preview-header .template-selector select { min-width: 0; width: 100%; }
+  .preview-header .btn-download { justify-content: center; min-height: 48px; width: 100%; }
 }
 
 /* Features Section - Redesigned */

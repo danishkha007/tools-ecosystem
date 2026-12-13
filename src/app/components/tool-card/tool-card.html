@@ -1,11 +1,5 @@
-<article
-  class="card"
-  role="button"
-  tabindex="0"
-  (click)="navigate()"
-  (keydown.enter)="navigate()"
-  (keydown.space)="navigate(); $event.preventDefault()"
->
+<!-- <article class="card" role="button" tabindex="0" (click)="navigate()"
+  (keydown.enter)="navigate()" (keydown.space)="navigate(); $event.preventDefault()">
   <span class="badge back"></span>
   <span class="badge">{{ categoryName || tool.category }}</span>
   <div class="card-header" *ngIf="tool.icon">
@@ -26,4 +20,17 @@
       <span aria-hidden="true">→</span>
     </span>
   </div>
-</article>
+</article> -->
+
+<a class="tool-card" role="button" (click)="navigate()" (keydown.enter)="navigate()" (keydown.space)="navigate(); $event.preventDefault()" data-category=categoryName>
+  <div class="tool-card__meta">
+    <!-- <span class="tool-card__icon">
+      <img *ngIf="tool.icon" [src]="tool.icon" [alt]="tool.iconAlt || tool.name" height="32" />
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4v4a5 5 0 0 0 5 5h4M19 4v4a5 5 0 0 1-5 5M12 13v7m0 0-3-3m3 3 3-3"/></svg>
+    </span> -->
+    <span class="tool-card__tag">{{ categoryName || tool.category }}</span>
+  </div>
+  <h3 class="tool-card__title">{{ tool.name }}</h3>
+  <p class="tool-card__desc" [innerHTML]="tool.longDescription || tool.shortDescription"></p>
+  <div class="tool-card__cta">{{ tool.buttonText }}<span aria-hidden="true">→</span></div>
+</a>

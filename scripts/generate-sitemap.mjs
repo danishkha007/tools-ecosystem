@@ -15,6 +15,9 @@ const staticPages = [
   { route: '/', changefreq: 'daily', priority: '1.0' },
   { route: '/about', changefreq: 'monthly', priority: '0.8' },
   { route: '/contact', changefreq: 'monthly', priority: '0.7' },
+  { route: '/privacy-policy', changefreq: 'yearly', priority: '0.4' },
+  { route: '/terms-of-service', changefreq: 'yearly', priority: '0.4' },
+  { route: '/cookie-policy', changefreq: 'yearly', priority: '0.4' },
 ];
 
 const categoryOrder = [

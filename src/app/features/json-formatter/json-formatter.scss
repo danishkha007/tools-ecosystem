@@ -30,14 +30,15 @@
 .option-label {
     display: flex;
     align-items: center;
+    min-height: 44px;
     gap: 8px;
     font-size: 14px;
     color: #374151;
     cursor: pointer;
 
     input[type="checkbox"] {
-        width: 18px;
-        height: 18px;
+        width: 20px;
+        height: 20px;
         cursor: pointer;
         accent-color: #3b82f6;
     }
@@ -45,6 +46,7 @@
 
 .action-buttons {
     display: flex;
+    flex-wrap: wrap;
     gap: 8px;
 }
 
@@ -60,10 +62,17 @@
     color: #374151;
     cursor: pointer;
     transition: all 0.2s;
+    min-height: 44px;
 
     &:hover {
         background: #e5e7eb;
     }
+}
+
+@media (max-width: 480px) {
+    .json-formatter-card { padding: 16px; }
+    .action-buttons { max-width: 100%; }
+    .action-btn { flex: 1 1 auto; justify-content: center; min-width: 0; }
 }
 
 .formatter-body {
@@ -168,6 +177,7 @@
     align-items: center;
     gap: 6px;
     padding: 6px 12px;
+    min-height: 44px;
     background: #ffffff;
     border: 1px solid #e5e7eb;
     border-radius: 6px;

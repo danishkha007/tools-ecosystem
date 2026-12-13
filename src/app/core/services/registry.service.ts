@@ -67,6 +67,18 @@ const categoryPageLoader = (() => import('../../pages/category/category').then(m
 const toolComponentLoaders: Record<string, MainToolComponentLoader> = {
     'loan-calculator': () =>
         import('../../features/calculators/loan-calculator/loan-calculator').then(m => m.LoanCalculatorComponent),
+    'emi-prepayment-calculator': () =>
+        import('../../features/calculators/india-finance-tools/india-finance-tools').then(m => m.IndiaFinanceToolsComponent),
+    'debt-free-date-calculator': () =>
+        import('../../features/calculators/india-finance-tools/india-finance-tools').then(m => m.IndiaFinanceToolsComponent),
+    'loan-comparison-calculator': () =>
+        import('../../features/calculators/india-finance-tools/india-finance-tools').then(m => m.IndiaFinanceToolsComponent),
+    'gst-calculator-india': () =>
+        import('../../features/calculators/india-finance-tools/india-finance-tools').then(m => m.IndiaFinanceToolsComponent),
+    'sip-calculator': () =>
+        import('../../features/calculators/india-finance-tools/india-finance-tools').then(m => m.IndiaFinanceToolsComponent),
+    'fd-calculator': () =>
+        import('../../features/calculators/india-finance-tools/india-finance-tools').then(m => m.IndiaFinanceToolsComponent),
     'gann-hexagonal-sr-calculator': () =>
         import('../../features/calculators/gann/hexagonal-support-resistance/hexagonal-sr-calculator').then(m => m.GannCalculator),
     'resume-builder': () =>
@@ -83,4 +95,6 @@ const toolComponentLoaders: Record<string, MainToolComponentLoader> = {
         import('../../features/qr-code-generator/qr-code-generator').then(m => m.QrCodeGeneratorComponent),
     'command-designer': () =>
         import('../../features/command-designer/command-designer').then(m => m.CommandDesignerComponent),
+    'dep-graph-viewer': () =>
+        import('../../features/dep-graph-viewer/dep-graph-viewer').then(m => m.DepGraphViewerComponent),
 };

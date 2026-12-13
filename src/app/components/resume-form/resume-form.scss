@@ -102,6 +102,7 @@ $success-color: #22c55e;
     textarea,
     select {
       width: 100%;
+      min-height: 44px;
       padding: 0.5625rem 0.75rem;
       font-size: 0.875rem;
       font-family: inherit;
@@ -160,8 +161,8 @@ $success-color: #22c55e;
     }
     
     input[type="checkbox"] {
-      width: 16px;
-      height: 16px;
+      width: 20px;
+      height: 20px;
       margin-right: 0.5rem;
       cursor: pointer;
       accent-color: $primary-color;
@@ -171,6 +172,7 @@ $success-color: #22c55e;
   .checkbox-group {
     display: flex;
     align-items: center;
+    min-height: 44px;
     padding: 0.375rem 0;
     
     label {

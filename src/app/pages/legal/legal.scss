@@ -1,0 +1,20 @@
+.legal-page {
+  max-width: 900px;
+  margin: 36px auto 64px;
+  padding: 40px clamp(20px, 5vw, 56px);
+  color: var(--text-color, #263243);
+  background: var(--surface-color, #fff);
+  border-radius: 18px;
+  line-height: 1.7;
+  box-shadow: 0 8px 32px #14233b12;
+}
+.legal-page header { margin-bottom: 32px; }
+.eyebrow { color: #2f84ff; font-size: .8rem; font-weight: 700; letter-spacing: .12em; }
+h1 { margin: 8px 0; line-height: 1.2; font-size: clamp(2rem, 5vw, 3rem); }
+h2 { margin: 28px 0 8px; font-size: 1.25rem; }
+.updated { color: #667085; }
+p { margin: 8px 0 12px; }
+a { color: #1769d2; overflow-wrap: anywhere; }
+@media (max-width: 480px) {
+  .legal-page { margin: 16px 12px 40px; padding: 28px 20px; border-radius: 14px; }
+}

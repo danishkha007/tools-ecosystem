@@ -24,9 +24,11 @@ export class HomeComponent implements OnInit {
 
   categories: Category[] = [];
   allTools: Tool[] = [];
+  get toolCount(): number { return this.allTools.length; }
   filteredTools: Tool[] = [];
   // adPlacements: number[] = [];
 
+  searchQuery = '';
   sortOption: SortOption = 'name-asc';
   selectedCategory: string | null = null;
 
@@ -92,20 +94,51 @@ export class HomeComponent implements OnInit {
     return this.selectedCategory === categoryName;
   }
 
+  onSearchChange(): void {
+    this.applySort();
+  }
+
+  clearSearch(): void {
+    this.searchQuery = '';
+    this.applySort();
+  }
+
+  clearFilters(): void {
+    this.searchQuery = '';
+    this.selectedCategory = null;
+    this.applySort();
+  }
+
   applySort(): void {
-    if (this.selectedCategory) {
-      this.filteredTools = this.dataService.getToolsByCategory(this.selectedCategory);
-    } else {
-      // Show all tools
-      this.filteredTools = [...this.allTools];
+    let tools = this.selectedCategory
+      ? this.dataService.getToolsByCategory(this.selectedCategory)
+      : [...this.allTools];
+
+    // Apply search filter across tool name, category, tags, and descriptions
+    if (this.searchQuery && this.searchQuery.trim()) {
+      const queryWords = this.searchQuery.trim().toLowerCase().split(/\s+/).filter(w => w.length > 0);
+
+      tools = tools.filter(tool => {
+        const categoryName = (this.getCategoryName(tool) || '').toLowerCase();
+        const tags = (tool.tags || []).join(' ').toLowerCase();
+        const shortDesc = (tool.shortDescription || '').toLowerCase();
+        const longDesc = (tool.longDescription || '').toLowerCase();
+        const name = (tool.name || '').toLowerCase();
+        const toolId = (tool.id || '').toLowerCase();
+
+        const searchableText = `${name} ${toolId} ${categoryName} ${tool.category || ''} ${shortDesc} ${longDesc} ${tags}`;
+        return queryWords.every(word => searchableText.includes(word));
+      });
     }
 
     // Apply sorting
     if (this.sortOption === 'name-asc') {
-      this.filteredTools.sort((a, b) => a.name.localeCompare(b.name));
+      tools.sort((a, b) => a.name.localeCompare(b.name));
     } else if (this.sortOption === 'name-desc') {
-      this.filteredTools.sort((a, b) => b.name.localeCompare(a.name));
+      tools.sort((a, b) => b.name.localeCompare(a.name));
     }
+
+    this.filteredTools = tools;
   }
 
 

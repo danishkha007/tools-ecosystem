@@ -155,7 +155,7 @@
       --feature-gap: 16px;
 
       width: calc(100vw - 32px);
-      grid-template-columns: 40px minmax(0, 1fr) 40px;
+      grid-template-columns: 44px minmax(0, 1fr) 44px;
       gap: 8px;
 
       .features-grid {
@@ -167,8 +167,8 @@
       }
 
       .carousel-button {
-        width: 40px;
-        height: 40px;
+        width: 44px;
+        height: 44px;
 
         span {
           font-size: 2rem;

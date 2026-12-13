@@ -163,11 +163,13 @@ export class SeoService {
         "price": "0",
         "priceCurrency": "USD"
       },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": toolData?.rating?.toString() || "5",
-        "reviewCount": toolData?.reviewsCount?.toString() || "5"
-      }
+      ...(Number(toolData.rating) > 0 && Number(toolData.reviewsCount) > 0 ? {
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": toolData.rating,
+          "reviewCount": toolData.reviewsCount
+        }
+      } : {})
     };
     scriptTag.textContent = JSON.stringify(webAppJsonLd);
   }

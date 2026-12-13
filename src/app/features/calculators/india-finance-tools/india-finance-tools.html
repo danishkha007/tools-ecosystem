@@ -1,0 +1,90 @@
+<section class="finance-tool" aria-labelledby="finance-title">
+  <header><p class="eyebrow">INDIA FINANCE TOOLS</p><h2 id="finance-title">{{ title }}</h2><p>Estimate results instantly in your browser. Your inputs stay on this device.</p></header>
+  <form (ngSubmit)="calculate()">
+    @if (id === 'emi-prepayment-calculator') {
+      <div class="fields">
+        <label>Loan amount (₹)<input type="number" min="1" step="1000" [(ngModel)]="amount" name="amount"></label>
+        <label>Annual interest rate (%)<input type="number" min="0" step="0.01" [(ngModel)]="rate" name="rate"></label>
+        <label>Tenure (years)<input type="number" min="1" step="1" [(ngModel)]="years" name="years"></label>
+        <label>EMI start date<input type="date" required [(ngModel)]="startDate" name="startDate"></label>
+        <label>Prepayment amount (₹)<input type="number" min="0" step="1000" [(ngModel)]="prepayment" name="prepayment"></label>
+        <label>Prepayment date<input type="date" required [(ngModel)]="prepaymentDate" name="prepaymentDate"></label>
+      </div>
+      <div class="options"><label><input type="checkbox" [(ngModel)]="recurring" name="recurring"> Repeat prepayment monthly</label><label><input type="checkbox" [(ngModel)]="reduceTenure" name="reduceTenure"> Keep EMI and reduce tenure</label></div>
+      @if (hasCalculated) {
+        <div class="results"><article><span>Interest saved</span><b>{{ format(savedInterest) }}</b></article><article><span>Interest before</span><b>{{ format(beforeInterest) }}</b></article><article><span>Interest after</span><b>{{ format(afterInterest) }}</b></article><article><span>Payoff tenure</span><b>{{ baselineMonths }} → {{ updatedMonths }} months</b></article><article><span>{{ reduceTenure ? 'Monthly EMI' : 'Revised EMI' }}</span><b>{{ format(updatedEmi) }}</b></article></div>
+        <p class="compare">Before: {{ baselineMonths }} payments at {{ format(baseEmi) }}/month · After: {{ updatedMonths }} payments at {{ format(updatedEmi) }}/month</p>
+        <h3>Updated amortization schedule</h3><div class="table-scroll"><table><thead><tr><th>Month</th><th>Date</th><th>Payment</th><th>Interest</th><th>Principal</th><th>Balance</th></tr></thead><tbody>@for (row of schedule; track row.month) {<tr><td>{{ row.month }}</td><td>{{ row.date }}</td><td>{{ format(row.payment) }}</td><td>{{ format(row.interest) }}</td><td>{{ format(row.principal) }}</td><td>{{ format(row.balance) }}</td></tr>}</tbody></table></div>
+      }
+    }
+    @if (id === 'debt-free-date-calculator') {
+      <h3>Your loans and cards</h3>
+      @for (debt of debts; track $index; let i = $index) {<div class="fields debt-row"><label>Name<input [(ngModel)]="debt.name" [name]="'debtName' + i"></label><label>Balance (₹)<input type="number" min="1" [(ngModel)]="debt.balance" [name]="'debtBalance' + i"></label><label>Rate (% p.a.)<input type="number" min="0" step="0.01" [(ngModel)]="debt.rate" [name]="'debtRate' + i"></label><label>Minimum monthly EMI (₹)<input type="number" min="1" [(ngModel)]="debt.minimum" [name]="'debtMinimum' + i"></label><button type="button" class="remove" (click)="removeDebt(i)" [disabled]="debts.length < 2">Remove</button></div>}
+      <button type="button" class="secondary" (click)="addDebt()">+ Add loan or card</button><label class="extra">Extra monthly amount (₹)<input type="number" min="0" [(ngModel)]="debtExtra" name="debtExtra"></label>
+      @if (hasCalculated) {<div class="results">@for (item of debtResults; track item.label) {<article class="wide"><span>{{ item.label }} · {{ item.result.months }} months</span><b>Debt-free {{ item.result.date }}</b><span>Total interest: {{ format(item.result.interest) }}</span><span>Payoff order: {{ item.result.order.join(' → ') }}</span></article>}</div>}
+    }
+    @if (id === 'loan-comparison-calculator') {
+      <div class="offer-list">@for (offer of offers; track $index; let i = $index) {<fieldset><legend>Offer {{ i + 1 }}</legend><div class="fields"><label>Loan amount (₹)<input type="number" min="1" [(ngModel)]="offer.amount" [name]="'offerAmount' + i"></label><label>Annual rate (%)<input type="number" min="0" step="0.01" [(ngModel)]="offer.rate" [name]="'offerRate' + i"></label><label>Tenure (years)<input type="number" min="1" [(ngModel)]="offer.years" [name]="'offerYears' + i"></label><label>Processing fee (₹)<input type="number" min="0" [(ngModel)]="offer.fee" [name]="'offerFee' + i"></label></div>@if (offers.length > 2) {<button type="button" class="remove" (click)="removeOffer(i)">Remove offer</button>}</fieldset>}</div>
+      @if (offers.length < 3) {<button type="button" class="secondary" (click)="addOffer()">+ Add offer</button>}
+      @if (hasCalculated) {<div class="results">@for (result of loanResults; track $index; let i = $index) {<article><span>Offer {{ i + 1 }} EMI</span><b>{{ format(result.emi) }}/month</b><span>Interest: {{ format(result.interest) }}</span><span>Total cost incl. fee: {{ format(result.total + offers[i].fee) }}</span></article>}</div>}
+    }
+    @if (id === 'gst-calculator-india') {
+      <div class="fields"><label>Amount (₹)<input type="number" min="0" step="0.01" [(ngModel)]="gstAmount" name="gstAmount"></label><label>GST rate<select [(ngModel)]="gstRate" name="gstRate"><option [ngValue]="5">5%</option><option [ngValue]="12">12%</option><option [ngValue]="18">18%</option><option [ngValue]="28">28%</option><option [ngValue]="-1">Custom</option></select></label>@if (gstRate === -1) {<label>Custom rate (%)<input type="number" min="0" step="0.01" [(ngModel)]="customGstRate" name="customGstRate"></label>}<label>Calculation<select [(ngModel)]="gstMode" name="gstMode"><option value="add">Add GST to base amount</option><option value="remove">Remove GST from total</option></select></label></div>
+      @if (hasCalculated) {<div class="results"><article><span>{{ gstMode === 'add' ? 'Base amount' : 'Amount before GST' }}</span><b>{{ format(gstNet) }}</b></article><article><span>CGST</span><b>{{ format(cgst) }}</b></article><article><span>SGST</span><b>{{ format(sgst) }}</b></article><article><span>{{ gstMode === 'add' ? 'Total including GST' : 'Total including GST' }}</span><b>{{ format(gstMode === 'add' ? resultValue : gstAmount) }}</b></article></div>}
+    }
+    @if (id === 'sip-calculator') {
+      <div class="fields"><label>Monthly investment (₹)<input type="number" min="1" [(ngModel)]="sipMonthly" name="sipMonthly"></label><label>Expected annual return (%)<input type="number" min="0" step="0.1" [(ngModel)]="sipRate" name="sipRate"></label><label>Investment period (years)<input type="number" min="1" max="100" [(ngModel)]="sipYears" name="sipYears"></label></div>
+      @if (hasCalculated) {<div class="results"><article><span>Estimated value</span><b>{{ format(resultValue) }}</b></article><article><span>Total invested</span><b>{{ format(invested) }}</b></article><article><span>Estimated growth</span><b>{{ format(resultValue - invested) }}</b></article></div><h3>Year-wise projection</h3><div class="projection">@for (item of projection; track item.year) {<div class="year"><span>Year {{ item.year }}</span><div><i [style.width.%]="item.value / maxBar * 100"></i></div><b>{{ format(item.value) }}</b><small>Invested {{ format(item.invested) }}</small></div>}</div>}
+    }
+    @if (id === 'fd-calculator') {
+      <div class="fields"><label>Deposit amount (₹)<input type="number" min="1" [(ngModel)]="fdPrincipal" name="fdPrincipal"></label><label>Annual interest rate (%)<input type="number" min="0" step="0.1" [(ngModel)]="fdRate" name="fdRate"></label><label>Tenure (years)<input type="number" min="1" max="100" [(ngModel)]="fdYears" name="fdYears"></label><label>Compounding periods/year<select [(ngModel)]="fdCompounding" name="fdCompounding"><option [ngValue]="1">Yearly</option><option [ngValue]="2">Half-yearly</option><option [ngValue]="4">Quarterly</option><option [ngValue]="12">Monthly</option></select></label></div>
+      @if (hasCalculated) {<div class="results"><article><span>Maturity value</span><b>{{ format(resultValue) }}</b></article><article><span>Deposit amount</span><b>{{ format(invested) }}</b></article><article><span>Estimated interest</span><b>{{ format(resultValue - invested) }}</b></article></div><h3>Year-wise projection</h3><div class="projection">@for (item of projection; track item.year) {<div class="year"><span>Year {{ item.year }}</span><div><i [style.width.%]="item.value / maxBar * 100"></i></div><b>{{ format(item.value) }}</b><small>Deposit {{ format(item.invested) }}</small></div>}</div>}
+    }
+    @if (validationError) {<p class="error" role="alert">{{ validationError }}</p>}
+    <button class="calculate" type="submit">Calculate</button>
+  </form>
+  <p class="disclaimer">For estimation only, not financial advice.</p>
+</section>
+@if (id === 'emi-prepayment-calculator') {
+  <article class="finance-guide" aria-labelledby="emi-guide-title">
+    <p class="reviewed">Reviewed: December 2026</p>
+    <h2 id="emi-guide-title">How to plan a loan prepayment in India</h2>
+    <p>A prepayment is an extra amount paid toward a loan principal before the scheduled end of the loan. Because future interest is calculated on the outstanding balance, reducing that balance can lower the interest you pay over time. This calculator estimates that effect for a fixed rate and regular monthly payments. It is useful for comparing scenarios before you ask your lender for an updated repayment schedule.</p>
+
+    <h3>What the calculator compares</h3>
+    <p>The calculator first builds a baseline amortization schedule from the loan amount, annual rate and tenure. It then applies the entered prepayment on the selected month and totals the interest in the revised schedule. “Interest saved” is the difference between those two modelled totals. With “Keep EMI and reduce tenure” selected, the regular EMI stays the same and the loan is paid off earlier. If you clear that option, the calculator estimates a revised EMI over the remaining original term. The monthly-repeat option applies the entered extra amount from the chosen month onward.</p>
+    <p>For the standard reducing-balance EMI model, monthly rate <em>r</em> is the annual rate divided by 12, then by 100; <em>n</em> is the number of monthly instalments. The EMI formula is <strong>P × r × (1 + r)<sup>n</sup> ÷ ((1 + r)<sup>n</sup> − 1)</strong>, where <em>P</em> is the principal outstanding at the start. The schedule calculates each month’s interest on the current balance, then subtracts the principal portion of the payment. A lender may use different dates, rounding, rate-reset rules or charges, so its statement can differ.</p>
+
+    <h3>Worked example: a ₹10 lakh loan</h3>
+    <p>Consider an illustrative loan of ₹10,00,000 at 9% per year for 20 years, with a one-time ₹1,00,000 prepayment in month 12. At the same EMI, this calculator estimates a monthly payment of about ₹8,997, total interest of about ₹11,59,342 without the extra payment, and about ₹8,05,352 after it. In this model, the loan is paid off in 190 months instead of 240, and the estimated interest difference is about ₹3,53,990. The totals are rounded to the nearest rupee here; the schedule retains decimal precision internally. This is an example output, not a lender quote or a promise of savings. Re-enter the same values above to see the schedule and compare a different prepayment date or amount.</p>
+
+    <h3>How to use it</h3>
+    <ol>
+      <li>Use the current outstanding principal from your latest loan statement, rather than the original sanctioned amount if repayments have already begun.</li>
+      <li>Enter the annual interest rate, remaining tenure, EMI start date, prepayment amount and expected payment date.</li>
+      <li>Choose whether the prepayment repeats monthly and whether you want to keep the EMI to shorten the tenure.</li>
+      <li>Select Calculate. Compare interest before and after, the estimated number of payments and the updated schedule.</li>
+      <li>Try other dates or amounts, then ask the lender for its own part-payment illustration and applicable charges before acting.</li>
+    </ol>
+
+    <h3>Practical checks before paying extra</h3>
+    <ul>
+      <li>Keep enough accessible savings for emergencies and near-term expenses; a loan prepayment may not be easy to reverse.</li>
+      <li>Confirm whether the lender will reduce the EMI or the tenure, and when the extra payment will be credited to principal.</li>
+      <li>Check the loan agreement, Key Facts Statement and lender’s written response for charges, minimum amounts and payment cut-off dates.</li>
+      <li>For a floating-rate loan, remember that a future rate change can alter both EMI and payoff time. This calculator holds the entered rate constant.</li>
+      <li>Compare the interest avoided with other uses for the money, including high-cost debt and savings goals. The calculator does not estimate tax, investment returns or liquidity value.</li>
+    </ul>
+
+    <h3>A cash-flow example for a small business household</h3>
+    <p>Imagine a household where one person runs a neighbourhood shop and income rises during festival months but is less predictable at other times. A large prepayment made from a strong month could reduce the loan balance, yet using all of that month’s surplus may leave too little for inventory, rent, supplier payments or a quiet period. One practical comparison is to model a single smaller part-payment after the household has set aside its operating and emergency cash, then compare it with several affordable monthly extras. This is a planning scenario, not a recommendation: the right buffer and timing depend on the household’s own obligations. The calculator can compare the interest and schedule effects, but it cannot judge whether the remaining cash is enough to run a business or cover an unexpected expense.</p>
+
+    <h3>RBI prepayment-charge rules: check which case applies</h3>
+    <p>The Reserve Bank of India’s Pre-payment Charges on Loans Directions, 2025 apply to loans sanctioned or renewed on or after 1 January 2026. For covered floating-rate loans for non-business purposes to individuals, regulated entities cannot levy prepayment charges. Other categories and fixed-rate loans may be treated differently; dual-rate loans depend on whether the loan is floating or fixed when prepaid. Existing loans and lender type can also matter. The rules are specific, so do not assume every loan is charge-free: check the RBI directions and your lender’s sanction letter and agreement for your case. <a href="https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=12878" target="_blank" rel="noopener noreferrer">Read the RBI directions</a>.</p>
+
+    <h3>Limits of this estimate</h3>
+    <p>This model assumes a constant annual rate, equal monthly instalments and a prepayment applied within its selected month. It does not include rate resets, irregular payment dates, lender rounding, fees, insurance, tax effects or a lender-specific minimum prepayment. Your actual outstanding principal may also differ from a simple schedule. Treat the result as a planning comparison and use the lender’s current amortization statement before making a decision.</p>
+
+    <p class="finance-disclaimer">For estimation only, not financial advice. This page is general information, not a recommendation to borrow, invest or prepay.</p>
+  </article>
+}

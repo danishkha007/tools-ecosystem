@@ -533,6 +533,28 @@
 }
 
 @media (max-width: 600px) {
+  .container { padding-inline: 12px; }
+
+  .header-section { padding: 32px 12px; }
+  .header-section h1 { font-size: clamp(32px, 10vw, 42px); overflow-wrap: anywhere; }
+
+  .calculator-card { padding: 20px; }
+
+  .input-section {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .input-group {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .input-group input { min-height: 46px; width: 100%; }
+  .button-group { flex-wrap: wrap; }
+  .button-group button { min-height: 44px; }
+
   .hex-ring-dynamic {
     flex-direction: column;
     gap: 10px;
